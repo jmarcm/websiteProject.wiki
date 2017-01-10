@@ -1,9 +1,2 @@
-Welcome to the websiteProject wiki!
-
-```html
-  <ol class="carousel-indicators">
-    <li data-target="#portfolio-carousel" data-slide-to="0" class="active"></li>
-    <li data-target="#portfolio-carousel" data-slide-to="1"></li>
-    <li data-target="#portfolio-carousel" data-slide-to="2"></li>
-  </ol>
-```
+## Bienvenue sur ce wiki
+Vous avez le projet de créer un site web ou vous vous êtes déjà lancé, nous nous efforcerons de vous proposer les réponses à vos questions.
